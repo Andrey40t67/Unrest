@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samarodki — Свинские кольца</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-gradient"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🐷</div>
+      <div>
+        <div class="brand-name">Samarodki</div>
+        <div class="brand-tagline">Ювелирка в стиле дерзкой свинки</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#collection">Коллекция</a>
+      <a href="#story">История</a>
+      <a href="#atelier">Ателье</a>
+      <a href="#press">Отзывы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="ghost" id="themeToggle" aria-label="Переключить тему">Темнее</button>
+      <button class="primary">Запись в ателье</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Кольца как манифест свободы</p>
+        <h1>Свинья — символ упрямства, игры и роскоши.</h1>
+        <p class="lede">
+          Samarodki — ювелирный бренд, который превращает образ свиньи в иконический дизайн.
+          Каждое кольцо — ручная работа, смелый взгляд на собственную дикость.
+        </p>
+        <div class="hero-actions">
+          <button class="primary">Смотреть коллекцию</button>
+          <button class="ghost">Заказать кастом</button>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <span class="meta-number">24</span>
+            <span class="meta-label">Мини-скульптуры в коллекции</span>
+          </div>
+          <div>
+            <span class="meta-number">78%</span>
+            <span class="meta-label">Повторных клиентов</span>
+          </div>
+          <div>
+            <span class="meta-number">3-6</span>
+            <span class="meta-label">Недель на кастом</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass-card">
+          <div class="floating-label">Новинка сезона</div>
+          <div class="ring-3d" aria-hidden="true">
+            <div class="ring-circle"></div>
+            <div class="ring-shine"></div>
+            <div class="ring-pig">🐷</div>
+          </div>
+          <div class="card-footer">
+            <div>
+              <p class="card-title">Pink Velvet Hog</p>
+              <p class="card-sub">Серебро 925, розовый турмалин</p>
+            </div>
+            <button class="ghost">Подробнее</button>
+          </div>
+        </div>
+        <div class="floating-orbs">
+          <div class="orb"></div>
+          <div class="orb"></div>
+          <div class="orb"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Коллекция</p>
+          <h2>Ювелирные свинки, которые улыбаются вам</h2>
+          <p class="lede">12 форм, 4 металла, камни под ваш характер. Сменные пятачки, скрытые
+            гравировки и сияние, которое ловит любые лучи.</p>
+        </div>
+        <div class="filters">
+          <button class="chip active" data-filter="all">Все</button>
+          <button class="chip" data-filter="bold">Брутальные</button>
+          <button class="chip" data-filter="soft">Лиричные</button>
+          <button class="chip" data-filter="gem">С камнями</button>
+        </div>
+      </div>
+      <div class="card-grid" id="productGrid"></div>
+    </section>
+
+    <section id="story" class="section split">
+      <div>
+        <p class="eyebrow">Манифест</p>
+        <h2>Свобода быть собой — даже если ты свинка</h2>
+        <p class="lede">Мы родились в мастерской, где глина, металл и капля дерзости превращаются
+          в кольца-персонажи. Каждая мордочка — с характером: хитрая, мечтательная или
+          королевская.</p>
+        <div class="pill-list">
+          <span class="pill">Мини-скульптуры</span>
+          <span class="pill">Ручная пайка</span>
+          <span class="pill">Серебро / золото</span>
+          <span class="pill">Турмалины</span>
+          <span class="pill">Гравировка внутри</span>
+        </div>
+        <div class="progress">
+          <div class="progress-label"><span>Эскиз</span><span>30%</span></div>
+          <div class="progress-bar"><span style="width:30%"></span></div>
+          <div class="progress-label"><span>Воск + литьё</span><span>60%</span></div>
+          <div class="progress-bar"><span style="width:60%"></span></div>
+          <div class="progress-label"><span>Отделка + камни</span><span>90%</span></div>
+          <div class="progress-bar"><span style="width:90%"></span></div>
+        </div>
+      </div>
+      <div class="story-panel">
+        <div class="panel">
+          <p class="eyebrow">Материалы</p>
+          <h3>Серебро 925 / Золото 585</h3>
+          <p>Внутри — скрытый штамп Samarodki и линза-пятачок, чтобы ловить блики.</p>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Свет</p>
+          <h3>Глитч-грани и зеркала</h3>
+          <p>Фаски повторяют форму пятачка, создавая оптическую иллюзию объёма.</p>
+        </div>
+        <div class="panel accent">
+          <p class="eyebrow">Кастом</p>
+          <h3>Ваш сюжет</h3>
+          <p>Присылайте историю свинки, цвет камня и рукописную фразу — мы превратим её в кольцо.</p>
+          <button class="primary full">Заполнить бриф</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="atelier" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Ателье Samarodki</p>
+          <h2>Хэндмейд, который чувствуется</h2>
+          <p class="lede">Каждый кольцеформа создаётся мастером вручную. Мы фиксируем весь процесс — от эскиза до полировки — и делимся с клиентами.</p>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-value">4K</span>
+            <span class="metric-label">Фотографии процесса</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">92%</span>
+            <span class="metric-label">Согласование с 1-й попытки</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">24/7</span>
+            <span class="metric-label">Консьерж</span>
+          </div>
+        </div>
+      </div>
+      <div class="atelier-grid">
+        <div class="atelier-card">
+          <div class="atelier-media shimmer"></div>
+          <div class="atelier-body">
+            <p class="eyebrow">Процесс</p>
+            <h3>Воск, металл и характер</h3>
+            <p>Свинок лепят из ювелирного воска, чтобы уловить мимику, затем отливают в металле и шлифуют до зеркала.</p>
+          </div>
+        </div>
+        <div class="atelier-card">
+          <div class="atelier-media" id="atelier-video">
+            <div class="play-circle">▶</div>
+          </div>
+          <div class="atelier-body">
+            <p class="eyebrow">Видео-отчёты</p>
+            <h3>Каждый этап в вашей ленте</h3>
+            <p>Короткие reels с литья, обработки и закрепки камней. Ваша свинка — главный герой.</p>
+          </div>
+        </div>
+        <div class="atelier-card accent">
+          <div class="atelier-body">
+            <p class="eyebrow">VR-примерка</p>
+            <h3>Примеряйте прямо в браузере</h3>
+            <p>WebAR-модель кольца на палец. Поддерживаем камеру и точные размеры.</p>
+            <button class="ghost full">Запустить AR-демо</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gradient" id="press">
+      <div class="section-head centered">
+        <p class="eyebrow">Отзывы и пресс</p>
+        <h2>Говорят: "Это не просто кольца, это персонажи"</h2>
+      </div>
+      <div class="carousel" id="pressCarousel">
+        <button class="carousel-control prev" aria-label="Назад">‹</button>
+        <div class="carousel-track">
+          <div class="carousel-item">
+            <p class="quote">«Pink Velvet Hog чувствуется тяжёлым и роскошным. Пятачок сияет как зеркало.»</p>
+            <div class="quote-meta">
+              <span>Маргарита, коллекционерка</span>
+              <span>Москва</span>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <p class="quote">«Дерзко и нежно одновременно. Идеальный подарок для тех, кто любит свиней и эстетизм.»</p>
+            <div class="quote-meta">
+              <span>Highsnobiety</span>
+              <span>Журнал</span>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <p class="quote">«Кольцо с сиянием турмалина, внутри гравировка с моим текстом — абсолютный кайф!»</p>
+            <div class="quote-meta">
+              <span>Антон, кастом-заказ</span>
+              <span>СПб</span>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control next" aria-label="Вперёд">›</button>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head centered">
+        <p class="eyebrow">FAQ</p>
+        <h2>Популярные вопросы</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Сколько занимает кастом?</summary>
+          <p>От эскиза до финала — 3-6 недель. Каждая свинка проходит три проверки с вами.</p>
+        </details>
+        <details>
+          <summary>Можно ли выбрать металл?</summary>
+          <p>Да, серебро 925, золото 585 или комбинированные варианты. Покрытие родием или эмалью по запросу.</p>
+        </details>
+        <details>
+          <summary>Как выбрать размер?</summary>
+          <p>Отправляем набор мерок и 3D-примерку в браузере. Подгоняем под температуру и форму пальцев.</p>
+        </details>
+        <details>
+          <summary>Делаете ли вы гравировки?</summary>
+          <p>Да, текст, координаты, символы. Внутри кольца — до 18 символов, снаружи — обсуждаем.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div>
+        <p class="eyebrow">Samarodki</p>
+        <h2>Расскажите историю своей свинки</h2>
+        <p class="lede">Опишите характер, выберите камень и металл — мы создадим кольцо, которое шепчет вашу историю.</p>
+      </div>
+      <form class="cta-form">
+        <label>
+          Ваше имя
+          <input type="text" placeholder="Мария" required />
+        </label>
+        <label>
+          Контакт
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Идея кольца
+          <textarea rows="3" placeholder="Хочу дерзкую свинку с чёрным турмалином"></textarea>
+        </label>
+        <div class="form-row">
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+            <span class="switch-label">Подписаться на backstage</span>
+          </label>
+          <button class="primary">Отправить</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="brand-name">Samarodki</div>
+      <p>Кольца-свиньи с характером и сиянием.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#collection">Коллекция</a>
+      <a href="#atelier">Ателье</a>
+      <a href="#press">Отзывы</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-social">
+      <a href="#">Instagram*</a>
+      <a href="#">Pinterest</a>
+      <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
